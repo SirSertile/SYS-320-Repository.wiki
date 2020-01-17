@@ -1,3 +1,6 @@
 * [[Get-Process]]
 * [[Select-Object]]
 * [[Where-Object]]
+* [[Send-MailMessage]]
+* [[Write-Host]]
+* [[Read-Host]]
