@@ -2,4 +2,5 @@
 ## Usage
 * Lists running processes
 ## Aliases
-* ps
+* `ps`
+* `gps`
